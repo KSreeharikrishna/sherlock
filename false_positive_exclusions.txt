@@ -1,4 +1,3 @@
-APClips
 Airliners
 Apple Developer
 Apple Discussions
@@ -20,6 +19,7 @@ ObservableHQ
 Odysee
 OurDJTalk
 PCGamer
+Pychess
 Rarible
 Realmeye
 Reddit
@@ -35,15 +35,14 @@ TryHackMe
 Velomania
 Vero
 Wikipedia
-WordPress
 YandexMusic
 authorSTREAM
 dailykos
 fixya
-hunting
 igromania
 interpals
 mercadolivre
+nnRU
 opennet
 phpRU
 social.tchncs.de

@@ -3,15 +3,15 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Carbonmade
 Chatujme.cz
 Codolio
+DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-HackerNews
 Hashnode
-Houzz
 Hubski
 Instapaper
 Linktree
@@ -28,6 +28,7 @@ Shelf
 SlideShare
 Splice
 Spotify
+TikTok
 Trakt
 TryHackMe
 Velomania
@@ -38,6 +39,9 @@ authorSTREAM
 dailykos
 fixya
 hunting
+igromania
 interpals
 mercadolivre
+opennet
+phpRU
 social.tchncs.de

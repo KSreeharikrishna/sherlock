@@ -14,12 +14,11 @@ Hashnode
 Houzz
 Hubski
 Instapaper
-Itch.io
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
-OurDJTalk
 PCGamer
 Rarible
 Realmeye
@@ -35,6 +34,8 @@ TryHackMe
 Velomania
 Vero
 Wikipedia
+WordPress
+Wordnik
 YandexMusic
 authorSTREAM
 dailykos

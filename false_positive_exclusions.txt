@@ -4,9 +4,9 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
 Championat
 Chatujme.cz
+Codecademy
 Codolio
 DeviantArt
 Discord.bio
@@ -43,7 +43,6 @@ hunting
 igromania
 interpals
 mercadolivre
-nnRU
 opennet
-phpRU
 social.tchncs.de
+xHamster
